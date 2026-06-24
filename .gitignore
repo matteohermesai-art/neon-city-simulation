@@ -1,0 +1,24 @@
+# .gitignore
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+.env
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+*.log
+checkpoint_50k.json
+ckpt_massive.json
+report_*.json
+report_massive.json
+seed_snapshot.json
+.DS_Store

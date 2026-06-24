@@ -1,0 +1,193 @@
+{
+  "timestamp": 1782266930.7736092,
+  "agent_count": 11,
+  "agents": [
+    {
+      "id": "1761cdf1-c705-48fe-96bb-e5810844c9ef",
+      "agent_type": "citizen",
+      "name": "citizen_0000",
+      "pos_x": 51,
+      "pos_y": 48,
+      "health": 100.0,
+      "energy": 100.0,
+      "age": 0,
+      "alive": true,
+      "wallet_data": {
+        "credits": 2080.7469012919596
+      },
+      "attributes": {},
+      "created_at": 1782266930.7714422,
+      "updated_at": 1782266930.7714422
+    },
+    {
+      "id": "52122420-82d4-46ff-a92d-204f82063b8f",
+      "agent_type": "citizen",
+      "name": "citizen_0001",
+      "pos_x": 22,
+      "pos_y": 29,
+      "health": 100.0,
+      "energy": 100.0,
+      "age": 0,
+      "alive": true,
+      "wallet_data": {
+        "credits": 2559.470053159591
+      },
+      "attributes": {},
+      "created_at": 1782266930.7714581,
+      "updated_at": 1782266930.7714584
+    },
+    {
+      "id": "a90165e3-be75-47c9-ad0c-4e8ca4f5dfcb",
+      "agent_type": "citizen",
+      "name": "citizen_0002",
+      "pos_x": 97,
+      "pos_y": 11,
+      "health": 100.0,
+      "energy": 100.0,
+      "age": 0,
+      "alive": true,
+      "wallet_data": {
+        "credits": 2586.394982914679
+      },
+      "attributes": {},
+      "created_at": 1782266930.7714684,
+      "updated_at": 1782266930.7714686
+    },
+    {
+      "id": "ab0feaa6-5a94-4169-a74a-ce2392651a97",
+      "agent_type": "citizen",
+      "name": "citizen_0003",
+      "pos_x": 49,
+      "pos_y": 67,
+      "health": 100.0,
+      "energy": 100.0,
+      "age": 0,
+      "alive": true,
+      "wallet_data": {
+        "credits": 6874.655520430454
+      },
+      "attributes": {},
+      "created_at": 1782266930.7714903,
+      "updated_at": 1782266930.7714903
+    },
+    {
+      "id": "90cec9fd-7640-4db4-bfa9-443567d2131c",
+      "agent_type": "citizen",
+      "name": "citizen_0004",
+      "pos_x": 68,
+      "pos_y": 11,
+      "health": 100.0,
+      "energy": 100.0,
+      "age": 0,
+      "alive": true,
+      "wallet_data": {
+        "credits": 9389.930874681506
+      },
+      "attributes": {},
+      "created_at": 1782266930.7715008,
+      "updated_at": 1782266930.771501
+    },
+    {
+      "id": "ae43dc33-d430-47c0-b1e8-b796f76a445c",
+      "agent_type": "hacker",
+      "name": "hacker_0000",
+      "pos_x": 62,
+      "pos_y": 25,
+      "health": 100.0,
+      "energy": 100.0,
+      "age": 0,
+      "alive": true,
+      "wallet_data": {
+        "credits": 4274.228984490286
+      },
+      "attributes": {},
+      "created_at": 1782266930.7715116,
+      "updated_at": 1782266930.7715116
+    },
+    {
+      "id": "3c703476-0796-4aab-8ab7-64c2b4e7c379",
+      "agent_type": "hacker",
+      "name": "hacker_0001",
+      "pos_x": 78,
+      "pos_y": 75,
+      "health": 100.0,
+      "energy": 100.0,
+      "age": 0,
+      "alive": true,
+      "wallet_data": {
+        "credits": 2245.253888866891
+      },
+      "attributes": {},
+      "created_at": 1782266930.7715309,
+      "updated_at": 1782266930.771531
+    },
+    {
+      "id": "bcbd2df2-44c9-47f8-9fe9-50d03da02af1",
+      "agent_type": "corporation",
+      "name": "corporation_0000",
+      "pos_x": 47,
+      "pos_y": 49,
+      "health": 100.0,
+      "energy": 100.0,
+      "age": 0,
+      "alive": true,
+      "wallet_data": {
+        "credits": 8628.77277326175
+      },
+      "attributes": {},
+      "created_at": 1782266930.771544,
+      "updated_at": 1782266930.771544
+    },
+    {
+      "id": "bc1df8a1-0629-477f-9780-33673ecb1745",
+      "agent_type": "police",
+      "name": "police_0000",
+      "pos_x": 27,
+      "pos_y": 19,
+      "health": 100.0,
+      "energy": 100.0,
+      "age": 0,
+      "alive": true,
+      "wallet_data": {
+        "credits": 4668.684568551348
+      },
+      "attributes": {},
+      "created_at": 1782266930.7715528,
+      "updated_at": 1782266930.7715528
+    },
+    {
+      "id": "44530c97-cc24-45c5-b8f0-fc4f77d90fce",
+      "agent_type": "police",
+      "name": "police_0001",
+      "pos_x": 22,
+      "pos_y": 72,
+      "health": 100.0,
+      "energy": 100.0,
+      "age": 0,
+      "alive": true,
+      "wallet_data": {
+        "credits": 3454.186667661059
+      },
+      "attributes": {},
+      "created_at": 1782266930.7715602,
+      "updated_at": 1782266930.7715602
+    },
+    {
+      "id": "7766846e-3f9c-4bd1-8a6f-27b3eaadf4f0",
+      "agent_type": "police",
+      "name": "police_0002",
+      "pos_x": 91,
+      "pos_y": 67,
+      "health": 100.0,
+      "energy": 100.0,
+      "age": 0,
+      "alive": true,
+      "wallet_data": {
+        "credits": 6806.037451083126
+      },
+      "attributes": {},
+      "created_at": 1782266930.7715669,
+      "updated_at": 1782266930.771567
+    }
+  ]
+}
